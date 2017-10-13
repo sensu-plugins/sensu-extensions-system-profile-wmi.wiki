@@ -2,6 +2,8 @@ Here are my notes from manually installing dependencies and building a gem artif
 
 This gist was helpful to me in figuring out how Ruby Devkit works with the Ruby environment installed by choco:  [Full Ruby Stack Install using Chocolatey and PowerShell · GitHub](https://gist.github.com/ferventcoder/947479688d930e28d632)
 
+The base system is a VM built from [this Vagrant base box](https://app.vagrantup.com/mwrock/boxes/Windows2012R2)
+
 ## Install build dependencies
 
 1. [Install chocolatey package manager](https://chocolatey.org/docs/installation)
