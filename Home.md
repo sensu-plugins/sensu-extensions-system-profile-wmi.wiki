@@ -1,0 +1,1 @@
+Welcome to the sensu-extensions-system-profile-wmi wiki!
